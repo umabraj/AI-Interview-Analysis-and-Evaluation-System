@@ -1,6 +1,6 @@
 # AI-Powered Interview Preparation & Evaluation System
 
-Frontend-first interview prep app built with React.js + Vite. It runs in browser-only mode (no backend required) using localStorage for auth, resumes, interviews, and analytics.
+Full-stack interview preparation app built with React.js, Vite, Spring Boot, JWT authentication, and database-backed resume/interview analytics.
 
 ## Features
 
@@ -38,11 +38,38 @@ docs/API_ENDPOINTS.md
 
 ## Setup
 
-The Orchids startup command auto-installs and starts the frontend dev server.
+### Prerequisites
+
+- Java 21
+- Maven
+- Node.js and npm
 
 For backend configuration, copy `.env.example` to `.env` and fill values as needed.
 
-Open:
+### Run Backend
+
+```bash
+cd backend
+mvn spring-boot:run
+```
+
+The backend runs on:
+
+```text
+http://localhost:8080
+```
+
+### Run Frontend
+
+Open a second terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+The frontend runs on:
 
 ```text
 http://localhost:5173
