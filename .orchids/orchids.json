@@ -1,0 +1,9 @@
+{
+  "projectId": "14feb559-8f59-4e27-9259-1dead1aec6da",
+  "createdAt": 1778322559887,
+  "version": "1.0",
+  "startupCommands": [
+    "cd frontend; npm install; cd frontend; node node_modules/vite/bin/vite.js --host 0.0.0.0 --port 5173"
+  ],
+  "templateId": "any"
+}

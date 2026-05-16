@@ -1,0 +1,10 @@
+node_modules/
+dist/
+target/
+.env
+.env.local
+*.log
+hs_err_pid*.log
+replay_pid*.log
+.idea/
+.vscode/
