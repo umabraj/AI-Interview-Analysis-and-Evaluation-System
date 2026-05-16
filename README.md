@@ -48,9 +48,9 @@ For backend configuration, copy `.env.example` to `.env` and fill values as need
 
 ### Run Backend
 
-```bash
-cd backend
-mvn spring-boot:run
+```powershell
+cd D:\Project\backend
+java "-Dclassworlds.conf=C:\Maven\apache-maven-3.9.6\bin\m2.conf" "-Dmaven.home=C:\Maven\apache-maven-3.9.6" "-Dmaven.multiModuleProjectDirectory=D:\Project\backend" -classpath "C:\Maven\apache-maven-3.9.6\boot\plexus-classworlds-2.7.0.jar" org.codehaus.plexus.classworlds.launcher.Launcher spring-boot:run
 ```
 
 The backend runs on:
